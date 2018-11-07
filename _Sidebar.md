@@ -1,5 +1,5 @@
-- [Home](https://github.com/harvey103565/OI-Algorithm-wareh/wiki)
-- [Quick Reference]()
+- [序](https://github.com/harvey103565/OI-Algorithm-wareh/wiki)
+- [Quick Reference](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/Quick-Reference)
 - [背包问题](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98)
     - [0-1背包](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/0-1%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98)
     - [完全背包](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/%E5%AE%8C%E5%85%A8%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98)
