@@ -6,3 +6,6 @@
     - [多重背包](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/%E5%A4%9A%E9%87%8D%E8%83%8C%E5%8C%85)
 - [数据结构](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
     - [单调队列](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97)
+
+- [除了有趣没有什么用]
+    - [一道有趣的题：数字的根](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/%E6%95%B0%E5%AD%97%E7%9A%84%E6%A0%B9)
