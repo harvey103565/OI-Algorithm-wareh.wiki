@@ -8,4 +8,4 @@
     - [单调队列](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97)
 
 - [除了有趣没有什么用]
-    - [一道有趣的题：数字的根](https://github.com/harvey103565/OI-Algorithm-wareh.wiki.git)
+    - [一道有趣的题：数字的根](https://github.com/harvey103565/OI-Algorithm-wareh/wiki/%E4%B8%80%E9%81%93%E6%9C%89%E8%B6%A3%E7%9A%84%E9%A2%98%EF%BC%9A%E6%95%B0%E5%AD%97%E7%9A%84%E6%A0%B9)
